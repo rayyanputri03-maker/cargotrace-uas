@@ -10,6 +10,99 @@ class LocationSeeder extends Seeder
     public function run(): void
     {
         $hubs = [
+            // --- PELABUHAN INTERNASIONAL UTAMA (GLOBAL PORTS) ---
+            [
+                'name' => 'Port of Singapore (PSA Singapore)',
+                'city' => 'Singapore',
+                'country' => 'Singapore',
+                'latitude' => 1.2644,
+                'longitude' => 103.8223,
+            ],
+            [
+                'name' => 'Port of Shanghai (Yangshan Deep-Water Port)',
+                'city' => 'Shanghai',
+                'country' => 'China',
+                'latitude' => 30.6265,
+                'longitude' => 122.0650,
+            ],
+            [
+                'name' => 'Port of Busan (Busan New Port)',
+                'city' => 'Busan',
+                'country' => 'South Korea',
+                'latitude' => 35.0796,
+                'longitude' => 128.8315,
+            ],
+            [
+                'name' => 'Port of Tokyo (Tokyo Bay Container Terminal)',
+                'city' => 'Tokyo',
+                'country' => 'Japan',
+                'latitude' => 35.6192,
+                'longitude' => 139.7798,
+            ],
+            [
+                'name' => 'Port of Jebel Ali (DP World Dubai)',
+                'city' => 'Dubai',
+                'country' => 'United Arab Emirates',
+                'latitude' => 24.9857,
+                'longitude' => 55.0273,
+            ],
+            [
+                'name' => 'Port of Rotterdam (Maasvlakte Terminal)',
+                'city' => 'Rotterdam',
+                'country' => 'Netherlands',
+                'latitude' => 51.9550,
+                'longitude' => 4.1329,
+            ],
+            [
+                'name' => 'Port of Hamburg (Eurogate Container Terminal)',
+                'city' => 'Hamburg',
+                'country' => 'Germany',
+                'latitude' => 53.5249,
+                'longitude' => 9.9324,
+            ],
+            [
+                'name' => 'Port of Los Angeles (San Pedro Bay)',
+                'city' => 'Los Angeles',
+                'country' => 'United States',
+                'latitude' => 33.7405,
+                'longitude' => -118.2720,
+            ],
+            [
+                'name' => 'Port of Santos (South America Hub)',
+                'city' => 'Santos',
+                'country' => 'Brazil',
+                'latitude' => -23.9608,
+                'longitude' => -46.3019,
+            ],
+            [
+                'name' => 'Port of Sydney (Port Botany Terminal)',
+                'city' => 'Sydney',
+                'country' => 'Australia',
+                'latitude' => -33.9746,
+                'longitude' => 151.2165,
+            ],
+            [
+                'name' => 'Port of Tanjung Priok (Jakarta International Container Terminal)',
+                'city' => 'Jakarta',
+                'country' => 'Indonesia',
+                'latitude' => -6.1045,
+                'longitude' => 106.8805,
+            ],
+            [
+                'name' => 'Port of Belawan (Medan International Seaport)',
+                'city' => 'Medan',
+                'country' => 'Indonesia',
+                'latitude' => 3.7889,
+                'longitude' => 98.6869,
+            ],
+            [
+                'name' => 'Port of Krueng Geukueh (Aceh Utara Seaport)',
+                'city' => 'Lhokseumawe',
+                'country' => 'Indonesia',
+                'latitude' => 5.2439,
+                'longitude' => 97.0419,
+            ],
+
             // --- WILAYAH ACEH ---
             [
                 'name' => 'Langsa Sorting Hub (DC Langsa)',
