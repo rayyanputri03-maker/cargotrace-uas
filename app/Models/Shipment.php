@@ -10,6 +10,17 @@ class Shipment extends Model
 {
     protected $guarded = ['id'];
 
+    protected function casts(): array
+    {
+        return [
+            'expected_departure' => 'datetime',
+            'expected_arrival' => 'datetime',
+            'estimated_arrival' => 'datetime',
+            'weight' => 'float',
+            'volume' => 'float',
+        ];
+    }
+
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
@@ -30,13 +41,18 @@ class Shipment extends Model
         return $this->belongsTo(Location::class, 'destination_id');
     }
 
+    public function items(): HasMany
+    {
+        return $this->hasMany(ShipmentItem::class);
+    }
+
     public function trackingEvents(): HasMany
     {
-        return $this->hasMany(TrackingEvent::class);
+        return $this->hasMany(TrackingEvent::class)->orderBy('event_time')->orderBy('id');
     }
 
     public function exceptions(): HasMany
     {
-        return $this->hasMany(ShipmentException::class);
+        return $this->hasMany(ShipmentException::class)->orderByDesc('id');
     }
 }

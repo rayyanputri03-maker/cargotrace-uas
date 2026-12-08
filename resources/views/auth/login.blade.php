@@ -33,14 +33,14 @@
 
             <div>
                 <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Email</label>
-                <input type="email" name="email" value="{{ old('email') }}" required autofocus
-                    placeholder="admin@cargotrace.id"
+                <input type="email" id="login-email" name="email" value="{{ old('email') }}" required autofocus
+                    placeholder="admin@cargotrace.test"
                     class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
 
             <div>
                 <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Password</label>
-                <input type="password" name="password" required
+                <input type="password" id="login-password" name="password" required
                     placeholder="••••••••"
                     class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
             </div>
@@ -57,6 +57,28 @@
                 Sign In
             </button>
         </form>
+
+        <div class="mt-6 pt-5 border-t border-slate-100">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">Demo Accounts (Password: <code class="text-slate-700">password</code>)</p>
+            <div class="grid grid-cols-3 gap-2 text-xs">
+                <button type="button" onclick="fillDemo('admin@cargotrace.test')" class="px-2.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold text-slate-700 transition">
+                    Admin
+                </button>
+                <button type="button" onclick="fillDemo('operator@cargotrace.test')" class="px-2.5 py-2 rounded-lg bg-blue-50 hover:bg-blue-100 font-semibold text-blue-700 transition">
+                    Operator
+                </button>
+                <button type="button" onclick="fillDemo('rayyan@cargo.test')" class="px-2.5 py-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 font-semibold text-emerald-700 transition">
+                    Customer
+                </button>
+            </div>
+        </div>
     </div>
+
+    <script>
+        function fillDemo(email) {
+            document.getElementById('login-email').value = email;
+            document.getElementById('login-password').value = 'password';
+        }
+    </script>
 </body>
 </html>
